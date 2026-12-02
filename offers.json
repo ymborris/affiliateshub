@@ -1,28 +1,6 @@
 {
- "generated": "2026-11-30T18:15:30Z",
+ "generated": "2026-12-02T01:05:35Z",
  "offers": [
-  {
-   "name": "AppLab",
-   "url": "https://muncheye.com/app-lab",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2026-11-30",
-   "details": "47 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Skillsmas Bundle",
-   "url": "https://muncheye.com/im-wealth-builders-skillsmas-bundle",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-11-30",
-   "details": "97 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
   {
    "name": "The Next Co-Author",
    "url": "https://muncheye.com/halloween-spooky-co-author",
@@ -145,7 +123,7 @@
    "source": "MunchEye"
   },
   {
-   "name": "MangaForge Studio",
+   "name": "Manga Royalty Studio",
    "url": "https://muncheye.com/manga-forge-studio",
    "network": "WarriorPlus",
    "niche": "other",
@@ -574,91 +552,113 @@
    "source": "MunchEye"
   },
   {
-   "name": "History Deck",
-   "url": "https://muncheye.com/history-deck",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-11-29",
+   "name": "Dubbify AI",
+   "url": "https://muncheye.com/seyi-adeleke-dubbify-ai",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-01",
+   "details": "$27 at 50%",
+   "price": 27.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "DesignEngine AI",
+   "url": "https://muncheye.com/designengine-ai",
+   "network": "Launchpad",
+   "niche": "software",
+   "launch": "2026-12-01",
    "details": "$17 at 50%",
    "price": 17.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "FlowCall AI",
-   "url": "https://muncheye.com/flowcall-ai",
-   "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-11-29",
-   "details": "$17 at 50%",
-   "price": 17.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "TerraSite AI",
-   "url": "https://muncheye.com/terrasite-ai",
-   "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-11-29",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Terra Site Builder",
-   "url": "https://muncheye.com/claude-site-builder",
-   "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-11-29",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Lead AI",
-   "url": "https://muncheye.com/lead-ai-ai-powered-lead-generation-software",
-   "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-11-29",
-   "details": "14.94 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "(PLR) SoloBusiness Mastery",
-   "url": "https://muncheye.com/fusionplr-resiliencecode-2",
+   "name": "KDP Commission Engine",
+   "url": "https://muncheye.com/george-katsoudas-kdp-commission-engine",
    "network": "WarriorPlus",
    "niche": "mmo",
-   "launch": "2026-11-29",
-   "details": "$3 at 50%",
-   "price": 3.0,
-   "commPct": 50.0,
+   "launch": "2026-12-01",
+   "details": "$27 at 60%",
+   "price": 27.0,
+   "commPct": 60.0,
    "source": "MunchEye"
   },
   {
-   "name": "The Bread & Butter Files",
-   "url": "https://muncheye.com/james-and-maxs-next-product-3",
+   "name": "Gumroad Passive Income: Build, Package & Sell Products That Earn",
+   "url": "https://muncheye.com/gumroad-passive-income-build-package-sell-products-that-earn",
    "network": "JVZoo",
-   "niche": "other",
-   "launch": "2026-11-29",
-   "details": "17 at 50%",
+   "niche": "mmo",
+   "launch": "2026-12-01",
+   "details": "12.95 at 50%",
    "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "[PLR] The AI Niche Detective",
-   "url": "https://muncheye.com/jason-oickle-the-ai-niche-detective-plr-package",
+   "name": "Start 20 Side Hustles Step by Step",
+   "url": "https://muncheye.com/start-20-side-hustles-step-by-step-warriorplus-launch",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-01",
+   "details": "17 at 100%",
+   "price": 0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "AI Affiliate Content Kit 2026 Edition",
+   "url": "https://muncheye.com/ai-affiliate-content-kit-2026-edition",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-01",
+   "details": "$9.95 at 50%",
+   "price": 9.95,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Watchtower Crypto Market Monitor for Windows",
+   "url": "https://muncheye.com/watchtower-crypto-market-monitor-for-windows",
+   "network": "JVZoo",
+   "niche": "finance",
+   "launch": "2026-12-01",
+   "details": "$37.00 at 50%",
+   "price": 37.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "G-stock",
+   "url": "https://muncheye.com/g-stock",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-01",
+   "details": "$650.00 at 25%",
+   "price": 650.0,
+   "commPct": 25.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Ownbot",
+   "url": "https://muncheye.com/ownbot-turn-any-custom-gpt-prompt-into-a-hosted-ai-assistant-with-its-own-link",
    "network": "WarriorPlus",
    "niche": "software",
-   "launch": "2026-11-29",
-   "details": "$7.97 at 75%",
-   "price": 7.97,
+   "launch": "2026-12-01",
+   "details": "$17 at 75%",
+   "price": 17.0,
    "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "The Secret Affiliate",
+   "url": "https://muncheye.com/john-thibodeau-the-secret-affiliate-case-study-affiliate-giveaway",
+   "network": "",
+   "niche": "mmo",
+   "launch": "2026-12-01",
+   "details": "$39 at 50%",
+   "price": 39.0,
+   "commPct": 50.0,
    "source": "MunchEye"
   }
  ]
