@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-04T14:15:51Z",
+ "generated": "2026-12-05T15:09:32Z",
  "offers": [
-  {
-   "name": "Epic Co-Author",
-   "url": "https://muncheye.com/epic-co-author",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-04",
-   "details": "$17 at 75%",
-   "price": 17.0,
-   "commPct": 75.0,
-   "source": "MunchEye"
-  },
   {
    "name": "Studio4",
    "url": "https://muncheye.com/studio4",
@@ -29,6 +18,17 @@
    "network": "JVZoo",
    "niche": "other",
    "launch": "2026-12-06",
+   "details": "27 at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Astrabotix GPT Migration Kit",
+   "url": "https://muncheye.com/im-wealth-builders-astrabotix-gpt-migration",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-07",
    "details": "27 at 50%",
    "price": 0,
    "commPct": 50.0,
@@ -156,6 +156,17 @@
    "source": "MunchEye"
   },
   {
+   "name": "The Rebel Trader Vault",
+   "url": "https://muncheye.com/sean-donahoe-ai-trading-engine",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-27",
+   "details": "$37 at 100%",
+   "price": 37.0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
    "name": "AISites",
    "url": "https://muncheye.com/aisites",
    "network": "JVZoo",
@@ -178,11 +189,33 @@
    "source": "MunchEye"
   },
   {
+   "name": "The 2027 AI Trading Kickstart",
+   "url": "https://muncheye.com/aitradingengine",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2027-01-07",
+   "details": "$27 at 100%",
+   "price": 27.0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
    "name": "aivideolaunch",
    "url": "https://muncheye.com/jan-ailaunch",
    "network": "JVZoo",
    "niche": "other",
-   "launch": "2027-01-07",
+   "launch": "2027-01-10",
+   "details": "$47 at 50%",
+   "price": 47.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Excel AI",
+   "url": "https://muncheye.com/excel-ai",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2027-01-11",
    "details": "$47 at 50%",
    "price": 47.0,
    "commPct": 50.0,
@@ -563,101 +596,68 @@
    "source": "MunchEye"
   },
   {
-   "name": "FLOW",
-   "url": "https://muncheye.com/mike-radu-flow",
+   "name": "Kiddo Craft Volume 2",
+   "url": "https://muncheye.com/kiddocraftv2",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-04",
+   "details": "$12 at 50%",
+   "price": 12.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "AI Vault",
+   "url": "https://muncheye.com/anjani-kumar-ai-genies",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-04",
+   "details": "$17 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "AI Big Launch 12",
+   "url": "https://muncheye.com/ai-big-launch-12",
    "network": "Launchpad",
-   "niche": "other",
-   "launch": "2026-12-03",
-   "details": "$17 at 50%",
-   "price": 17.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "AI Agent Super",
-   "url": "https://muncheye.com/aiagentsuper",
-   "network": "WarriorPlus",
    "niche": "software",
-   "launch": "2026-12-03",
-   "details": "$17 at 60%",
-   "price": 17.0,
-   "commPct": 60.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "AI Secret Codes",
-   "url": "https://muncheye.com/supergoodproduct-aisecretcodes",
-   "network": "WarriorPlus",
-   "niche": "software",
-   "launch": "2026-12-03",
-   "details": "$9.70 at 70%",
-   "price": 9.7,
-   "commPct": 70.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Winter Art Studio",
-   "url": "https://muncheye.com/sam-arief-coloring-book",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-03",
-   "details": "$17 at 50%",
-   "price": 17.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Videoo AI",
-   "url": "https://muncheye.com/ali-blackwell-mailprime",
-   "network": "WarriorPlus",
-   "niche": "software",
-   "launch": "2026-12-03",
-   "details": "$17 at 50%",
-   "price": 17.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Kids Activity Prints",
-   "url": "https://muncheye.com/kids-activity-prints",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-03",
-   "details": "$19 at 50%",
-   "price": 19.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "$0 Funnel In A Box",
-   "url": "https://muncheye.com/0-funnel-in-a-box-a-complete-leadsleap-funnel-imported-in-minutes-9-dimesale-50-commissions",
-   "network": "WarriorPlus",
-   "niche": "mmo",
-   "launch": "2026-12-03",
-   "details": "9 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Unleashed Sales Machine",
-   "url": "https://muncheye.com/unleashed-sales-machine",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-03",
-   "details": "$ 9.99 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Christmas Mischief Studio",
-   "url": "https://muncheye.com/christmas-mischief-studio",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-03",
+   "launch": "2026-12-04",
    "details": "17 at 50%",
    "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "AI VibeCoder",
+   "url": "https://muncheye.com/ai-vibecoder",
+   "network": "Launchpad",
+   "niche": "software",
+   "launch": "2026-12-04",
+   "details": "$17 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Epic Co-Author",
+   "url": "https://muncheye.com/epic-co-author",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-04",
+   "details": "$17 at 75%",
+   "price": 17.0,
+   "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "[PLR] Christmas Product Builder",
+   "url": "https://muncheye.com/tekcloudllc-christmas-product-builder-with-plr",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-04",
+   "details": "$5.95 (Its Dime Sale Price) at 50%",
+   "price": 5.95,
    "commPct": 50.0,
    "source": "MunchEye"
   }
