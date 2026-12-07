@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-06T15:10:23Z",
+ "generated": "2026-12-07T18:21:18Z",
  "offers": [
-  {
-   "name": "DM Commander",
-   "url": "https://muncheye.com/dm-commander",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2026-12-06",
-   "details": "27 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
   {
    "name": "Astrabotix GPT Migration Kit",
    "url": "https://muncheye.com/im-wealth-builders-astrabotix-gpt-migration",
@@ -343,6 +332,17 @@
    "source": "MunchEye"
   },
   {
+   "name": "Lucid AI",
+   "url": "https://muncheye.com/lucid-ai",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2027-03-11",
+   "details": "$47 at 50%",
+   "price": 47.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
    "name": "Showcase You - Elite",
    "url": "https://muncheye.com/showcase-you-elite",
    "network": "JVZoo",
@@ -585,79 +585,79 @@
    "source": "MunchEye"
   },
   {
-   "name": "Affiliate Boss",
-   "url": "https://muncheye.com/affiliateboss",
-   "network": "JVZoo",
-   "niche": "mmo",
-   "launch": "2026-12-05",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Unlimited AI Video",
-   "url": "https://muncheye.com/seun-ogundele-unlimitedaivideo",
-   "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-12-05",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Sleuth Rooms Studio",
-   "url": "https://muncheye.com/sleuth-rooms-studio",
+   "name": "Kiddo Craft Volume 2",
+   "url": "https://muncheye.com/kiddocraftv2",
    "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2026-12-05",
-   "details": "$17 at 50%",
-   "price": 17.0,
+   "launch": "2026-12-06",
+   "details": "$12 at 50%",
+   "price": 12.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Studio4",
-   "url": "https://muncheye.com/studio4",
+   "name": "DM Commander",
+   "url": "https://muncheye.com/dm-commander",
    "network": "JVZoo",
    "niche": "other",
-   "launch": "2026-12-05",
-   "details": "37 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Christmas Deal | Kids Prompt Mega Vault",
-   "url": "https://muncheye.com/picture-comprehension-prompt-vault",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-05",
+   "launch": "2026-12-06",
    "details": "27 at 50%",
    "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Brand Lock",
-   "url": "https://muncheye.com/brand-lock",
-   "network": "WarriorPlus",
-   "niche": "mmo",
-   "launch": "2026-12-05",
-   "details": "9.95 at 100%",
-   "price": 0,
-   "commPct": 100.0,
+   "name": "TubeProfit AI",
+   "url": "https://muncheye.com/pranshu-gupta-2-dec-2026",
+   "network": "Launchpad",
+   "niche": "software",
+   "launch": "2026-12-06",
+   "details": "$17 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "[PLR] Niche Content Engine",
-   "url": "https://muncheye.com/product-launch-2",
+   "name": "(PLR) LaunchSequence Pro",
+   "url": "https://muncheye.com/fusionplr-resiliencerevenue",
    "network": "WarriorPlus",
    "niche": "mmo",
-   "launch": "2026-12-05",
-   "details": "$9 at 50%",
-   "price": 9.0,
+   "launch": "2026-12-06",
+   "details": "$3 at 50%",
+   "price": 3.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Brave",
+   "url": "https://muncheye.com/brave",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-06",
+   "details": "$35.00 at 0%",
+   "price": 35.0,
+   "commPct": 0.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "[PLR] The AI Offer Gap Finder",
+   "url": "https://muncheye.com/jason-oickle-the-ai-offer-gap-finder-plr-package",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-06",
+   "details": "$7.97 at 75%",
+   "price": 7.97,
+   "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Winter Junk Journal Creator - Unrestricted PLR",
+   "url": "https://muncheye.com/winter-junk-journal-creator-unrestricted-plr",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-06",
+   "details": "17 at 50%",
+   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   }
