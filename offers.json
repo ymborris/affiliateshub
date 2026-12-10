@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:54:58Z",
+ "generated": "2026-12-10T21:55:31Z",
  "offers": [
   {
    "name": "MCP Valet",
@@ -46,12 +46,12 @@
    "source": "MunchEye"
   },
   {
-   "name": "Ai+Video",
+   "name": "LiveTVAds",
    "url": "https://muncheye.com/todd-gross",
    "network": "",
-   "niche": "software",
+   "niche": "other",
    "launch": "2026-12-18",
-   "details": "47 at 50%",
+   "details": "37 at 50%",
    "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
@@ -178,17 +178,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "RebranderClub",
-   "url": "https://muncheye.com/im-wealth-builders-rebranderclub",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-01-12",
-   "details": "27 at 75%",
-   "price": 0,
-   "commPct": 75.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "AgenticAiSoftware",
    "url": "https://muncheye.com/newaisoftware",
    "network": "JVZoo",
@@ -230,6 +219,17 @@
    "details": "67 at 50%",
    "price": 0,
    "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "RebranderClub",
+   "url": "https://muncheye.com/im-wealth-builders-rebranderclub",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2027-01-26",
+   "details": "27 at 75%",
+   "price": 0,
+   "commPct": 75.0,
    "source": "MunchEye"
   },
   {
@@ -552,112 +552,112 @@
    "source": "MunchEye"
   },
   {
-   "name": "Traffic Lift",
-   "url": "https://muncheye.com/traffic-lift",
-   "network": "JVZoo",
-   "niche": "mmo",
-   "launch": "2026-12-08",
-   "details": "47 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Job Hunter Pipeline Core",
-   "url": "https://muncheye.com/job-hunter-pipeline-core",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2026-12-08",
-   "details": "$37 at 75%",
-   "price": 37.0,
-   "commPct": 75.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "AuthorVault: The Authority Author Vault",
-   "url": "https://muncheye.com/authorvault-the-fresh-start-author-vault",
+   "name": "Claude Skill Vault w/ Unrestricted PLR",
+   "url": "https://muncheye.com/claude-skill-vault-w-unrestricted-plr",
    "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-08",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Buyer Signal Traffic Masterclass",
-   "url": "https://muncheye.com/wayne-crowe-buyersignaltrafficmasterclass",
-   "network": "JVZoo",
    "niche": "mmo",
-   "launch": "2026-12-08",
-   "details": "$27 at 100%",
-   "price": 27.0,
-   "commPct": 100.0,
+   "launch": "2026-12-09",
+   "details": "5 at 60%",
+   "price": 0,
+   "commPct": 60.0,
    "source": "MunchEye"
   },
   {
-   "name": "Santa Verse Ai",
-   "url": "https://muncheye.com/atul-pareek-santa-verse-ai",
+   "name": "SongPay AI",
+   "url": "https://muncheye.com/clicksbotz-ai-webhost",
    "network": "Launchpad",
    "niche": "software",
-   "launch": "2026-12-08",
+   "launch": "2026-12-09",
    "details": "$17 at 50%",
    "price": 17.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Cozy Coloring Book Maker Make cozy coloring books in minutes, with matching cove",
-   "url": "https://muncheye.com/cozy-coloring-book-maker-make-cozy-coloring-books-in-minutes-with-matching-covers-then-sell-them-on-amazon-kdp-and-etsy",
-   "network": "JVZoo",
+   "name": "BundleSuite 100 confirmed Launch",
+   "url": "https://muncheye.com/bundlesuite-100-confirmed-launch",
+   "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2026-12-08",
+   "launch": "2026-12-09",
+   "details": "$17 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "6FigureRobots",
+   "url": "https://muncheye.com/6figurerobots-bundle",
+   "network": "Launchpad",
+   "niche": "other",
+   "launch": "2026-12-09",
    "details": "$27 at 50%",
    "price": 27.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "DIY Store Clarity Kit",
-   "url": "https://muncheye.com/diy-store-clarity-kit",
+   "name": "(PLR) Income Stream Architect",
+   "url": "https://muncheye.com/fusionplr-launchsequence-pro",
    "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-08",
-   "details": "19 at 75%",
-   "price": 0,
-   "commPct": 75.0,
+   "niche": "mmo",
+   "launch": "2026-12-09",
+   "details": "$3 at 50%",
+   "price": 3.0,
+   "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Unleashed Sales Machine",
-   "url": "https://muncheye.com/unleashed-sales-machine",
+   "name": "GraceSprout Prints",
+   "url": "https://muncheye.com/gracesprout-prints",
    "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2026-12-08",
-   "details": "$ 9.99 at 50%",
+   "launch": "2026-12-09",
+   "details": "17 at 50%",
    "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "From Burnout to Balance — AI-Enhanced Self-Help PLR",
-   "url": "https://muncheye.com/maximize-from-burnout-to-balance-ai-enhanced-self-help-plr",
+   "name": "(AI Super Prompt)Coloring Book Studio 3-in-1",
+   "url": "https://muncheye.com/plr-experts-ai-super-prompt-the-page-architect-3",
    "network": "WarriorPlus",
    "niche": "software",
-   "launch": "2026-12-08",
-   "details": "7 at 50%",
-   "price": 0,
+   "launch": "2026-12-09",
+   "details": "$5-$197 at 70%",
+   "price": 5.0,
+   "commPct": 70.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "TrafixPress",
+   "url": "https://muncheye.com/trafixpress-ai-autopilot-for-wordpress-that-never-writes-the-same-article-twice",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-09",
+   "details": "$37 at 50%",
+   "price": 37.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "ZippyCardCreator",
-   "url": "https://muncheye.com/zippycardcreator-by-paul-hammond",
+   "name": "Local Business Audit & Agency Delivery Complete Bundle",
+   "url": "https://muncheye.com/local-business-audit-agency-delivery-complete-bundle",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-09",
+   "details": "$79.99 at 50%",
+   "price": 79.99,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Experience Monetization Formulator",
+   "url": "https://muncheye.com/experience-monetization-formulator",
    "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2026-12-08",
-   "details": "$14.95 at 50%",
-   "price": 14.95,
+   "launch": "2026-12-09",
+   "details": "$19.95 at 50%",
+   "price": 19.95,
    "commPct": 50.0,
    "source": "MunchEye"
   }
