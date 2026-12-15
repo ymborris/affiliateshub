@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:51:33Z",
+ "generated": "2026-12-15T00:23:15Z",
  "offers": [
   {
    "name": "Tantei Box",
@@ -157,7 +157,7 @@
   },
   {
    "name": "AIVX Labs",
-   "url": "https://muncheye.com/wayne-crowe-alan-magliocca-aivx-labs",
+   "url": "https://muncheye.com/aivxlabs",
    "network": "JVZoo",
    "niche": "other",
    "launch": "2027-01-12",
@@ -266,17 +266,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "SkyNetAI",
-   "url": "https://muncheye.com/skynetai",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-03-02",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "Coooming Soon",
    "url": "https://muncheye.com/march",
    "network": "JVZoo",
@@ -343,11 +332,11 @@
    "source": "MunchEye"
   },
   {
-   "name": "EvilAI",
-   "url": "https://muncheye.com/evilai",
+   "name": "SkyNetAI (confirmed)",
+   "url": "https://muncheye.com/skynetai",
    "network": "JVZoo",
    "niche": "other",
-   "launch": "2027-04-06",
+   "launch": "2027-04-13",
    "details": "$47 at 50%",
    "price": 47.0,
    "commPct": 50.0,
@@ -438,6 +427,17 @@
    "launch": "2027-06-29",
    "details": "$37 at 50%",
    "price": 37.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "EvilAI (confirmed)",
+   "url": "https://muncheye.com/evilai",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2027-07-13",
+   "details": "$47 at 50%",
+   "price": 47.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -541,124 +541,124 @@
    "source": "MunchEye"
   },
   {
-   "name": "TrackerMint",
-   "url": "https://muncheye.com/trackermint",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-12",
-   "details": "$17.00 at 100%",
-   "price": 17.0,
-   "commPct": 100.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "AFFIRocket",
-   "url": "https://muncheye.com/affirocket-art-flair",
+   "name": "ChatRank",
+   "url": "https://muncheye.com/december-13th",
    "network": "Launchpad",
    "niche": "other",
-   "launch": "2026-12-12",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "1150+ Editable Pinterest Canva Templates",
-   "url": "https://muncheye.com/pinterest-canva-templates",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-12",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Unleashed Sales Machine",
-   "url": "https://muncheye.com/unleashed-sales-machine",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-12",
-   "details": "$ 9.99 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "ExpertVerse AI",
-   "url": "https://muncheye.com/misan-morrison-expertverseai",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2026-12-12",
-   "details": "47 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Mystery Gamebook Factory",
-   "url": "https://muncheye.com/mystery-gamebook-factory",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-12",
-   "details": "1-27 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Ai-AffiliateBonuses",
-   "url": "https://muncheye.com/ai-affiliatebonuses",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2026-12-12",
-   "details": "$197 at 50%",
-   "price": 197.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "SeniorPuzzle Pro",
-   "url": "https://muncheye.com/seniorpuzzle-pro-senior-puzzle-activity-book-maker",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-12",
+   "launch": "2026-12-13",
    "details": "$17 at 50%",
    "price": 17.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Decade Memory Lane Studio",
-   "url": "https://muncheye.com/decade-memory-lane-studio",
+   "name": "TherapyBook Studio",
+   "url": "https://muncheye.com/therapy-workbook",
    "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2026-12-12",
-   "details": "$17 at 50%",
-   "price": 17.0,
+   "launch": "2026-12-13",
+   "details": "$16 at 50%",
+   "price": 16.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "AI-Assisted Side Hustles 2027 Upgrade",
-   "url": "https://muncheye.com/ai-assisted-side-hustles-2027-upgrade",
-   "network": "",
-   "niche": "software",
-   "launch": "2026-12-12",
-   "details": "9.97 at 100%",
-   "price": 0,
-   "commPct": 100.0,
+   "name": "(PLR) Close With Clarity",
+   "url": "https://muncheye.com/fusionplr-income-stream-architect",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-13",
+   "details": "$3 at 50%",
+   "price": 3.0,
+   "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Reeltide",
-   "url": "https://muncheye.com/reeltide",
-   "network": "Launchpad",
+   "name": "[PLR] The Standout Visual Brand",
+   "url": "https://muncheye.com/jason-oickle-the-standout-visual-brand-plr-package",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-13",
+   "details": "$7.97 at 75%",
+   "price": 7.97,
+   "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Creator Space Lab",
+   "url": "https://muncheye.com/creator-space-lab",
+   "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2026-12-12",
-   "details": "$27 at 40%",
-   "price": 27.0,
+   "launch": "2026-12-13",
+   "details": "27 at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Time Capsule Puzzle Studio",
+   "url": "https://muncheye.com/antechflow-time-capsule-puzzle-studio",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-13",
+   "details": "17.00 at 80%",
+   "price": 0,
+   "commPct": 80.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Unlocking AI Profits-The Ultimate Guide to Making Money with Artificial Intellig",
+   "url": "https://muncheye.com/unlocking-ai-profits-the-ultimate-guide-to-making-money-with-artificial-intelligence",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-13",
+   "details": "$8.99 at 40%",
+   "price": 8.99,
    "commPct": 40.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "(AI Workflow) Crossword Architect 3-in-1 PLR",
+   "url": "https://muncheye.com/plr-experts-ai-super-prompt-coloring-book-studio-3-in-1",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-13",
+   "details": "$5-$197 at 70%",
+   "price": 5.0,
+   "commPct": 70.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Christmas Chaos Studio",
+   "url": "https://muncheye.com/christmas-chaos-studio",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-13",
+   "details": "14.95$ at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Bold &amp; Easy Coloring Studio",
+   "url": "https://muncheye.com/hau-nguyen-bold-easy-coloring-studio",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-13",
+   "details": "17 at 80%",
+   "price": 0,
+   "commPct": 80.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "HearthBook AI",
+   "url": "https://muncheye.com/al-cheeseman-hearthbook-ai",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-13",
+   "details": "$6 at 100%",
+   "price": 6.0,
+   "commPct": 100.0,
    "source": "MunchEye"
   }
  ]
