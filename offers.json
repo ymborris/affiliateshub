@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:51:49Z",
+ "generated": "2026-12-16T16:39:09Z",
  "offers": [
   {
    "name": "WebShieldAgency",
@@ -42,6 +42,17 @@
    "launch": "2026-12-20",
    "details": "$347 at 50%",
    "price": 347.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Christmas Software Blowout",
+   "url": "https://muncheye.com/eric-holmlund-et-al-christmas-software-blowout",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-20",
+   "details": "$27 at 50%",
+   "price": 27.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -101,8 +112,19 @@
    "source": "MunchEye"
   },
   {
-   "name": "WowClips",
-   "url": "https://muncheye.com/wowclips",
+   "name": "Podcrafter Elite",
+   "url": "https://muncheye.com/podcrafter-elite",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-31",
+   "details": "$34.00 at 50%",
+   "price": 34.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "ReviewClipsAi",
+   "url": "https://muncheye.com/reviewclipsai",
    "network": "JVZoo",
    "niche": "other",
    "launch": "2027-01-05",
@@ -120,6 +142,17 @@
    "details": "$27 at 100%",
    "price": 27.0,
    "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "One Man Shield Commercial",
+   "url": "https://muncheye.com/one-man-shield-commercial",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2027-01-10",
+   "details": "$47.00 at 50%",
+   "price": 47.0,
+   "commPct": 50.0,
    "source": "MunchEye"
   },
   {
@@ -152,6 +185,17 @@
    "launch": "2027-01-12",
    "details": "$37 at 50%",
    "price": 37.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "DM Commander",
+   "url": "https://muncheye.com/neil-napier-dm-commander",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2027-01-14",
+   "details": "47 at 50%",
+   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -211,6 +255,17 @@
    "source": "MunchEye"
   },
   {
+   "name": "GuruChannelsAI Premium",
+   "url": "https://muncheye.com/guruchannelsai-premium",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2027-02-02",
+   "details": "$39.00 at 50%",
+   "price": 39.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
    "name": "TokBuilder",
    "url": "https://muncheye.com/tokbuilder",
    "network": "JVZoo",
@@ -229,6 +284,17 @@
    "launch": "2027-02-09",
    "details": "$47 at 50%",
    "price": 47.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Silk",
+   "url": "https://muncheye.com/neil-napier-crewcrm",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2027-02-11",
+   "details": "47 at 50%",
+   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -592,72 +658,6 @@
    "launch": "2026-12-15",
    "details": "17 at 50%",
    "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "From Self-Doubt to Confidence — AI-Enhanced Self-Help PLR",
-   "url": "https://muncheye.com/maximize-from-self-doubt-to-confidence-ai-enhanced-self-help-plr",
-   "network": "WarriorPlus",
-   "niche": "software",
-   "launch": "2026-12-15",
-   "details": "7 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Kitsmith",
-   "url": "https://muncheye.com/kitsmith",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-15",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "AutoBook Kit",
-   "url": "https://muncheye.com/autobook-kit",
-   "network": "ClickBank",
-   "niche": "other",
-   "launch": "2026-12-15",
-   "details": "$17 at 75%",
-   "price": 17.0,
-   "commPct": 75.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "My Kids Book Studio",
-   "url": "https://muncheye.com/my-kids-book-studio",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-15",
-   "details": "27 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "AI Faceless Video Content Kit",
-   "url": "https://muncheye.com/ai-faceless-video-content-kit",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2026-12-15",
-   "details": "$12.00 at 50%",
-   "price": 12.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Strong After 50",
-   "url": "https://muncheye.com/strong-after-50",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2026-12-15",
-   "details": "$27.00 at 50%",
-   "price": 27.0,
    "commPct": 50.0,
    "source": "MunchEye"
   }
