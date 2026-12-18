@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:18:22Z",
+ "generated": "2026-12-18T11:56:04Z",
  "offers": [
   {
    "name": "LiveTVAds",
@@ -9,17 +9,6 @@
    "launch": "2026-12-18",
    "details": "37 at 50%",
    "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "RocketBundle",
-   "url": "https://muncheye.com/tim-verdouw-et-al-rockettoons-ai-2",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2026-12-20",
-   "details": "$347 at 50%",
-   "price": 347.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -35,17 +24,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "Manga Royalty Studio",
-   "url": "https://muncheye.com/manga-forge-studio",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-21",
-   "details": "27 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "StarProfits AI",
    "url": "https://muncheye.com/karthik-ramani-starprofitsai",
    "network": "JVZoo",
@@ -53,6 +31,17 @@
    "launch": "2026-12-23",
    "details": "$37 at 50%",
    "price": 37.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Property Campaign Studio",
+   "url": "https://muncheye.com/property-campaign-studio",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-26",
+   "details": "37 at 50%",
+   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -79,39 +68,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "LeadzAI",
-   "url": "https://muncheye.com/leadzai",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2026-12-29",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Podcrafter Elite",
-   "url": "https://muncheye.com/podcrafter-elite",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2026-12-31",
-   "details": "$34.00 at 50%",
-   "price": 34.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "ReviewClipsAi",
-   "url": "https://muncheye.com/reviewclipsai",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-01-05",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "The 2027 AI Trading Kickstart",
    "url": "https://muncheye.com/aitradingengine",
    "network": "JVZoo",
@@ -123,17 +79,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "One Man Shield Commercial",
-   "url": "https://muncheye.com/one-man-shield-commercial",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-01-10",
-   "details": "$47.00 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "aivideolaunch",
    "url": "https://muncheye.com/jan-ailaunch",
    "network": "JVZoo",
@@ -141,39 +86,6 @@
    "launch": "2027-01-10",
    "details": "$47 at 50%",
    "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Excel AI",
-   "url": "https://muncheye.com/excel-ai",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2027-01-11",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "AIVX Labs",
-   "url": "https://muncheye.com/aivxlabs",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-01-12",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "DM Commander",
-   "url": "https://muncheye.com/neil-napier-dm-commander",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-01-14",
-   "details": "47 at 50%",
-   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -189,17 +101,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "ScrollReel",
-   "url": "https://muncheye.com/scrollreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-01-19",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "AI AutoBots Pro 2.0",
    "url": "https://muncheye.com/karthik-ramani-aiautobotspro",
    "network": "JVZoo",
@@ -207,17 +108,6 @@
    "launch": "2027-01-20",
    "details": "$37 at 50%",
    "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Tba",
-   "url": "https://muncheye.com/adrian-isfan",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-01-25",
-   "details": "67 at 50%",
-   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -233,55 +123,11 @@
    "source": "MunchEye"
   },
   {
-   "name": "GuruChannelsAI Premium",
-   "url": "https://muncheye.com/guruchannelsai-premium",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-02-02",
-   "details": "$39.00 at 50%",
-   "price": 39.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "TokBuilder",
-   "url": "https://muncheye.com/tokbuilder",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-02-02",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "6th of 2026",
    "url": "https://muncheye.com/6th-of-2026",
    "network": "JVZoo",
    "niche": "other",
    "launch": "2027-02-09",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Silk",
-   "url": "https://muncheye.com/neil-napier-crewcrm",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-02-11",
-   "details": "47 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "RocketCinema",
-   "url": "https://muncheye.com/tim-verdouw-et-al-rocketcinema",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-02-13",
    "details": "$47 at 50%",
    "price": 47.0,
    "commPct": 50.0,
@@ -299,17 +145,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "PulseReel",
-   "url": "https://muncheye.com/pulsereel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-02-23",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "Coooming Soon",
    "url": "https://muncheye.com/march",
    "network": "JVZoo",
@@ -318,39 +153,6 @@
    "details": "$47 at 72%",
    "price": 47.0,
    "commPct": 72.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Lucid AI",
-   "url": "https://muncheye.com/lucid-ai",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2027-03-11",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Showcase You - Elite",
-   "url": "https://muncheye.com/showcase-you-elite",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-03-12",
-   "details": "1.10 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "SnapReel",
-   "url": "https://muncheye.com/snapreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-03-23",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
    "source": "MunchEye"
   },
   {
@@ -376,44 +178,11 @@
    "source": "MunchEye"
   },
   {
-   "name": "New RocketApp",
-   "url": "https://muncheye.com/tim-verdouw-et-al-rocketcinema-2",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-04-03",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "SkyNetAI (confirmed)",
-   "url": "https://muncheye.com/skynetai",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-04-13",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "Marketpresso AI",
    "url": "https://muncheye.com/marketpressoal",
    "network": "JVZoo",
    "niche": "software",
    "launch": "2027-04-21",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "EchoReel",
-   "url": "https://muncheye.com/echoreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-04-27",
    "details": "$37 at 50%",
    "price": 37.0,
    "commPct": 50.0,
@@ -427,17 +196,6 @@
    "launch": "2027-05-05",
    "details": "$47 at 50%",
    "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "BuzzReel",
-   "url": "https://muncheye.com/buzzreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-05-18",
-   "details": "$37 at 50%",
-   "price": 37.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -475,28 +233,6 @@
    "source": "MunchEye"
   },
   {
-   "name": "FlickReel",
-   "url": "https://muncheye.com/flickreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-06-29",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "EvilAI (confirmed)",
-   "url": "https://muncheye.com/evilai",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-07-13",
-   "details": "$47 at 50%",
-   "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
    "name": "Quizmatic",
    "url": "https://muncheye.com/karthik-ramani-lg",
    "network": "JVZoo",
@@ -504,28 +240,6 @@
    "launch": "2027-07-21",
    "details": "$47+ at 50%",
    "price": 47.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "LoopReel",
-   "url": "https://muncheye.com/loopreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-07-27",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "SparkReel",
-   "url": "https://muncheye.com/sparkreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-08-24",
-   "details": "$37 at 50%",
-   "price": 37.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -552,46 +266,156 @@
    "source": "MunchEye"
   },
   {
-   "name": "RemixReel",
-   "url": "https://muncheye.com/remixreel",
-   "network": "JVZoo",
+   "name": "Holiday Coloring Book Studio",
+   "url": "https://muncheye.com/sam-arief-coloring-book",
+   "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2027-09-28",
-   "details": "$37 at 50%",
-   "price": 37.0,
+   "launch": "2026-12-17",
+   "details": "$17 at 50%",
+   "price": 17.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "HypeReel",
-   "url": "https://muncheye.com/hypereel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-10-26",
-   "details": "$37 at 50%",
-   "price": 37.0,
+   "name": "AI New Year Mega",
+   "url": "https://muncheye.com/ai-new-year-mega-vault",
+   "network": "Launchpad",
+   "niche": "software",
+   "launch": "2026-12-17",
+   "details": "$17 at 50%",
+   "price": 17.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "OrbitReel",
-   "url": "https://muncheye.com/orbitreel",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2027-11-30",
-   "details": "$37 at 50%",
-   "price": 37.0,
+   "name": "[AI PLR] 365 Wins",
+   "url": "https://muncheye.com/365wins-plr",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-17",
+   "details": "$14 at 50%",
+   "price": 14.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "NovaReel",
-   "url": "https://muncheye.com/novareel",
-   "network": "JVZoo",
+   "name": "CampaignForge",
+   "url": "https://muncheye.com/arifianto-rahardi-campaignforge",
+   "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2027-12-28",
-   "details": "$37 at 50%",
-   "price": 37.0,
+   "launch": "2026-12-17",
+   "details": "$9.97 at 60%",
+   "price": 9.97,
+   "commPct": 60.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Veediyoz AI",
+   "url": "https://muncheye.com/veediyoz-ai",
+   "network": "Launchpad",
+   "niche": "software",
+   "launch": "2026-12-17",
+   "details": "27 at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "ClueMint: Mystery Puzzle Books + Promo Videos in Minutes",
+   "url": "https://muncheye.com/cluemint-mystery-puzzle-books-promo-videos-in-minutes",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-17",
+   "details": "14.95 at 60%",
+   "price": 0,
+   "commPct": 60.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Playmill",
+   "url": "https://muncheye.com/playmill-kids-activity-book-maker-for-kdp-etsy-sellers",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-17",
+   "details": "$18 at 50%",
+   "price": 18.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "The 2027 AI Affiliate Escape Plan",
+   "url": "https://muncheye.com/the-2027-ai-affiliate-escape-plan",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-17",
+   "details": "9.97 at 100%",
+   "price": 0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "2027 Planner & Journal Studio",
+   "url": "https://muncheye.com/2027-planner-journal-studio",
+   "network": "Launchpad",
+   "niche": "other",
+   "launch": "2026-12-17",
+   "details": "$17 at %",
+   "price": 17.0,
+   "commPct": 0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Relay Books Chrome Extension",
+   "url": "https://muncheye.com/relay-books-chrome-extension",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-17",
+   "details": "$17.00 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Paperverse Studio",
+   "url": "https://muncheye.com/paperverse-studio",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-17",
+   "details": "$157.00 at 50%",
+   "price": 157.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "The Stargazer",
+   "url": "https://muncheye.com/the-stargazers-companion-plr-night-sky-course",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-17",
+   "details": "$27.00 at 50%",
+   "price": 27.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Mystery Mosaic Studio",
+   "url": "https://muncheye.com/mystery-mosaic-studio-color-by-number-books-for-kdp-and-etsy",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-17",
+   "details": "$17 at 75%",
+   "price": 17.0,
+   "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "(PLR) Be a Certified AI Consultant",
+   "url": "https://muncheye.com/plr-be-a-certified-ai-consultant",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-17",
+   "details": "14.95 at 50%",
+   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
@@ -658,6 +482,182 @@
    "launch": "2026-12-16",
    "details": "$3 at 50%",
    "price": 3.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Christmas Prompt Magic",
+   "url": "https://muncheye.com/christmas-prompt-magic",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-16",
+   "details": "$9.99 at 50%",
+   "price": 9.99,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Arsenal Stack",
+   "url": "https://muncheye.com/arsenalstack",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-16",
+   "details": "$27 at 50%",
+   "price": 27.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Handwriting Workbook Studio Pro",
+   "url": "https://muncheye.com/handwriting-workbook-studio-pro",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-16",
+   "details": "27 at 75%",
+   "price": 0,
+   "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "AI Chatbot Builder (30 recurring commission)",
+   "url": "https://muncheye.com/chirps-build-ai-customer-support-voice-sales-agents-for-your-business-21",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-16",
+   "details": "$249 at 30%",
+   "price": 249.0,
+   "commPct": 30.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "AI Fan Page Income Machine",
+   "url": "https://muncheye.com/ai-fan-page-income-machine",
+   "network": "JVZoo",
+   "niche": "software",
+   "launch": "2026-12-16",
+   "details": "$17.00 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "[PLR] The AI Growth Playbook",
+   "url": "https://muncheye.com/jason-oickle-the-ai-growth-playbook-plr-lead-magnet-package",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-16",
+   "details": "$1 at 100%",
+   "price": 1.0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "FractionPress",
+   "url": "https://muncheye.com/fractionpress-kadam-sai-charan",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-16",
+   "details": "$17 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Ariadne",
+   "url": "https://muncheye.com/ariadnes-thread-30-day-money-calendar",
+   "network": "",
+   "niche": "other",
+   "launch": "2026-12-16",
+   "details": "$49/mo at 50%",
+   "price": 49.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "AutoDirector Kit",
+   "url": "https://muncheye.com/autodirector-kit",
+   "network": "ClickBank",
+   "niche": "other",
+   "launch": "2026-12-16",
+   "details": "$27 at 75%",
+   "price": 27.0,
+   "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "[PLR] AI Puzzle Book Maker",
+   "url": "https://muncheye.com/ai-puzzle-book-maker-plr",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-16",
+   "details": "$7 at 100%",
+   "price": 7.0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Anthropiq",
+   "url": "https://muncheye.com/mike-radu-anthropiq",
+   "network": "Launchpad",
+   "niche": "other",
+   "launch": "2026-12-15",
+   "details": "$15 at 50%",
+   "price": 15.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Motivational Viral Videos Bundle",
+   "url": "https://muncheye.com/motivational-viral-videos-bundle-unrestricted-plr",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-15",
+   "details": "$27 at 50%",
+   "price": 27.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Lead Magnet Gold 2026",
+   "url": "https://muncheye.com/lead-magnet-gold-2026-50-premium-done-for-you-lead-magnet-reports-7-dimesale-50-commissions-on-fe-oto",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-15",
+   "details": "27 at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "The AI Workday Upgrade PLR",
+   "url": "https://muncheye.com/plr-launch-dec-15",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-15",
+   "details": "9.95 at 100%",
+   "price": 0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Tantei Box",
+   "url": "https://muncheye.com/nazo-box-murder-mystery-nonogram-amazon-kdp-software-2001-in-prizes-2",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-15",
+   "details": "$19 at 50%",
+   "price": 19.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Treads ChaChing",
+   "url": "https://muncheye.com/treads-chaching",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-15",
+   "details": "17 at 50%",
+   "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   }
