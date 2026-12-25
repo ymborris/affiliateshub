@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:10:51Z",
+ "generated": "2026-12-25T12:59:36Z",
  "offers": [
   {
    "name": "Property Campaign Studio",
@@ -217,6 +217,17 @@
    "niche": "other",
    "launch": "2027-02-11",
    "details": "47 at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "First Skill Sold",
+   "url": "https://muncheye.com/first-skill-sold-by-dpapa",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2027-02-12",
+   "details": "17 at 50%",
    "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
@@ -563,102 +574,91 @@
    "source": "MunchEye"
   },
   {
-   "name": "StarProfits AI",
-   "url": "https://muncheye.com/karthik-ramani-starprofitsai",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2026-12-23",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "NY BundleApps",
-   "url": "https://muncheye.com/nybundleapps",
+   "name": "Novel Empire AI",
+   "url": "https://muncheye.com/novel-empire-ai",
    "network": "Launchpad",
-   "niche": "other",
-   "launch": "2026-12-23",
-   "details": "24.95 at 50%",
-   "price": 0,
+   "niche": "software",
+   "launch": "2026-12-24",
+   "details": "$15 at 50%",
+   "price": 15.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Listing Launch Studio AI",
-   "url": "https://muncheye.com/listing-launch-studio-ai",
+   "name": "MysteryForge AI",
+   "url": "https://muncheye.com/mysteryforge-ai",
    "network": "WarriorPlus",
    "niche": "software",
-   "launch": "2026-12-23",
-   "details": "27 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "KidTale AI",
-   "url": "https://muncheye.com/kidtale-ai",
-   "network": "WarriorPlus",
-   "niche": "software",
-   "launch": "2026-12-23",
-   "details": "17 at 75%",
-   "price": 0,
-   "commPct": 75.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "A+ Kit Builder for KDP",
-   "url": "https://muncheye.com/a-kit-builder-for-kdp-apps-by-jackson",
-   "network": "",
-   "niche": "software",
-   "launch": "2026-12-23",
-   "details": "39 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Script2Video - The Topic Edition",
-   "url": "https://muncheye.com/script2video-the-topic-edition",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-23",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "567 Cozy Winter Coloring Book - Unrestricted PLR",
-   "url": "https://muncheye.com/winter-junk-journal-creator-unrestricted-plr-2",
-   "network": "WarriorPlus",
-   "niche": "mmo",
-   "launch": "2026-12-23",
-   "details": "17 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Dot Lantern",
-   "url": "https://muncheye.com/giang-pham-dot-lantern",
-   "network": "WarriorPlus",
-   "niche": "other",
-   "launch": "2026-12-23",
-   "details": "17 at 75%",
-   "price": 0,
-   "commPct": 75.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Got Content? Turn It Into an Offer Worth Buying!",
-   "url": "https://muncheye.com/plr-ai-the-gpt-cashflow-kit-powered-by-prompt-psyops-2",
-   "network": "WarriorPlus",
-   "niche": "software",
-   "launch": "2026-12-23",
-   "details": "19 at 100%",
+   "launch": "2026-12-24",
+   "details": "9.97 at 100%",
    "price": 0,
    "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "HistoryForge AI",
+   "url": "https://muncheye.com/historyforge-ai-ai-powered-historical-book-creation-toolkit",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-24",
+   "details": "₹12.99 at 100%",
+   "price": 0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Amazon KDP Coloring Book Design & Quality Check",
+   "url": "https://muncheye.com/amazon-kdp-coloring-book-design-quality-check",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-24",
+   "details": "7.99 at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "KillerMystery KDP AI™",
+   "url": "https://muncheye.com/killermystery-kdp-ai",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-24",
+   "details": "₹12.99 at 100%",
+   "price": 0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Local Client Studio",
+   "url": "https://muncheye.com/local-client-studio",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-24",
+   "details": "$47 at 70%",
+   "price": 47.0,
+   "commPct": 70.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "(PLR) BrandMagnet Blueprint",
+   "url": "https://muncheye.com/fusionplr-brandmagnetblueprint",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-24",
+   "details": "$3 at 50%",
+   "price": 3.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "MiniSpine",
+   "url": "https://muncheye.com/minispine",
+   "network": "WarriorPlus",
+   "niche": "other",
+   "launch": "2026-12-24",
+   "details": "$14.95 at 50%",
+   "price": 14.95,
+   "commPct": 50.0,
    "source": "MunchEye"
   }
  ]
