@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-29T14:28:55Z",
+ "generated": "2026-12-30T13:37:23Z",
  "offers": [
-  {
-   "name": "LeadzAI",
-   "url": "https://muncheye.com/leadzai",
-   "network": "JVZoo",
-   "niche": "other",
-   "launch": "2026-12-29",
-   "details": "$37 at 50%",
-   "price": 37.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
   {
    "name": "Podcrafter Elite",
    "url": "https://muncheye.com/podcrafter-elite",
@@ -142,6 +131,17 @@
    "details": "27 at 75%",
    "price": 0,
    "commPct": 75.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Bazooka!",
+   "url": "https://muncheye.com/pankaj-malav-deepanker-r-webshieldagency-2",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2027-01-26",
+   "details": "$37 at 50%",
+   "price": 37.0,
+   "commPct": 50.0,
    "source": "MunchEye"
   },
   {
@@ -563,102 +563,102 @@
    "source": "MunchEye"
   },
   {
-   "name": "New Year Software Blowout",
-   "url": "https://muncheye.com/eric-holmlund-et-al-new-year-software-blowout",
-   "network": "JVZoo",
-   "niche": "software",
-   "launch": "2026-12-28",
-   "details": "$27 at 50%",
-   "price": 27.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "Cozy Case Studio",
-   "url": "https://muncheye.com/cozy-case-studio",
+   "name": "NicheMill",
+   "url": "https://muncheye.com/nichemill",
    "network": "WarriorPlus",
    "niche": "other",
-   "launch": "2026-12-28",
-   "details": "$16.70 at 50%",
-   "price": 16.7,
+   "launch": "2026-12-29",
+   "details": "$7.00 at 50%",
+   "price": 7.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "ClipsieAI",
-   "url": "https://muncheye.com/cloudsystems-clipsieai",
-   "network": "",
-   "niche": "software",
-   "launch": "2026-12-28",
-   "details": "47 at 50%",
-   "price": 0,
+   "name": "LeadzAI",
+   "url": "https://muncheye.com/leadzai",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "2026-12-29",
+   "details": "$37 at 50%",
+   "price": 37.0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Novel Empire AI",
-   "url": "https://muncheye.com/novel-empire-ai",
+   "name": "Year End Sale 2026",
+   "url": "https://muncheye.com/year-end-sale-2026",
    "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-12-28",
-   "details": "$15 at 50%",
-   "price": 15.0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "The 2027 PLR Library w/ Unrestricted PLR",
-   "url": "https://muncheye.com/the-2027-plr-library-w-unrestricted-plr",
-   "network": "WarriorPlus",
-   "niche": "mmo",
-   "launch": "2026-12-28",
-   "details": "9.99 at 60%",
-   "price": 0,
-   "commPct": 60.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "CiteVortex AI",
-   "url": "https://muncheye.com/citevortex-ai",
-   "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-12-28",
-   "details": "14.99 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "GoogleClient AI",
-   "url": "https://muncheye.com/googleclient-ai",
-   "network": "Launchpad",
-   "niche": "software",
-   "launch": "2026-12-28",
-   "details": "$ 14.94 at 50%",
-   "price": 0,
-   "commPct": 50.0,
-   "source": "MunchEye"
-  },
-  {
-   "name": "SnapLedger AI",
-   "url": "https://muncheye.com/snapledger-ai",
-   "network": "WarriorPlus",
-   "niche": "software",
-   "launch": "2026-12-28",
+   "niche": "other",
+   "launch": "2026-12-29",
    "details": "27 at 50%",
    "price": 0,
    "commPct": 50.0,
    "source": "MunchEye"
   },
   {
-   "name": "Cryptogram & Word Fill-In Vault",
-   "url": "https://muncheye.com/cryptogram-word-fill-in-vault",
-   "network": "WarriorPlus",
+   "name": "KD Scribble",
+   "url": "https://muncheye.com/december-28th",
+   "network": "Launchpad",
    "niche": "other",
-   "launch": "2026-12-28",
-   "details": "27 at 75%",
+   "launch": "2026-12-29",
+   "details": "$17 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Year-End PLR Clearance Sale",
+   "url": "https://muncheye.com/tekcloudllc-year-end-plr-clearance-sale",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-29",
+   "details": "$17 at 50%",
+   "price": 17.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "Andrew Darius: OmniTraffic 2027",
+   "url": "https://muncheye.com/omnitraffic-2027",
+   "network": "JVZoo",
+   "niche": "other",
+   "launch": "",
+   "details": "TBA at 50%",
    "price": 0,
-   "commPct": 75.0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "MysteryForge AI",
+   "url": "https://muncheye.com/mysteryforge-ai",
+   "network": "WarriorPlus",
+   "niche": "software",
+   "launch": "2026-12-29",
+   "details": "9.97 at 100%",
+   "price": 0,
+   "commPct": 100.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "THE BEGINNER",
+   "url": "https://muncheye.com/the-beginners-affiliate-success-guide",
+   "network": "Launchpad",
+   "niche": "mmo",
+   "launch": "2026-12-29",
+   "details": "3$ at 50%",
+   "price": 0,
+   "commPct": 50.0,
+   "source": "MunchEye"
+  },
+  {
+   "name": "(PLR) OperationalExcellence",
+   "url": "https://muncheye.com/fusionplr-operationalexcellence",
+   "network": "WarriorPlus",
+   "niche": "mmo",
+   "launch": "2026-12-29",
+   "details": "$3 at 50%",
+   "price": 3.0,
+   "commPct": 50.0,
    "source": "MunchEye"
   }
  ]
